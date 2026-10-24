@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+  import React, { useState, useEffect } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { productAPI } from "../service/api";
 import styles from "./css/Sell.module.css";
