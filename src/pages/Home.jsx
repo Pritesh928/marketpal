@@ -72,7 +72,7 @@ export default function HomePage() {
 
       <div className={styles.hero}>
         <h1 className={styles.heroTitle}>
-          buy or sell <span className={styles.accent}>anything :) </span>
+          Buy smart, sell easy <span className={styles.accent}> all in one place. </span>
         </h1>
         <p className={styles.heroSub}>
           from electronics products to lifestyle perks from 3d arts to 3d models everything can be listed here!!
